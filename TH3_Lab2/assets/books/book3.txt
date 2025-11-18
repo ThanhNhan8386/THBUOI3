@@ -1,0 +1,59 @@
+Chương 1: UI và UX là gì?
+
+UI (User Interface) là phần giao diện mà người dùng nhìn thấy và tương tác:
+màu sắc, font chữ, nút bấm, icon, bố cục...  
+UX (User Experience) là trải nghiệm tổng thể của người dùng khi sử dụng sản
+phẩm: dễ dùng hay không, thao tác có nhanh không, thông tin có rõ ràng không.
+
+Một ứng dụng đẹp nhưng khó sử dụng chỉ có UI tốt mà UX chưa ổn. Ngược lại,
+một ứng dụng nhìn đơn giản nhưng dễ dùng, rõ ràng lại mang đến UX tốt.
+
+Chương 2: Nguyên tắc bố cục
+
+Khi thiết kế giao diện, bạn nên chú ý vài nguyên tắc sau:
+
+1. Thứ bậc thị giác (visual hierarchy)  
+   Các phần quan trọng phải nổi bật hơn: tiêu đề to hơn, đậm hơn; nút chính
+   khác màu với nút phụ.
+
+2. Khoảng trắng (whitespace)  
+   Đừng "nhét" mọi thứ sát nhau. Khoảng trống giúp mắt người dùng dễ thở và
+   dễ nhóm thông tin lại thành từng khối.
+
+3. Tính nhất quán  
+   Cùng một loại thông tin nên dùng cùng màu, cùng kiểu chữ, cùng cách căn
+   lề. Điều này giúp người dùng không bị rối khi chuyển qua lại giữa các
+   màn hình.
+
+Chương 3: Thiết kế cho màn hình nhỏ
+
+Trên mobile, diện tích màn hình hạn chế. Bạn phải ưu tiên nội dung quan
+trọng nhất và hạn chế số thao tác cần thiết để hoàn thành một nhiệm vụ.
+
+Ví dụ:
+- Thay vì bắt người dùng đi qua 5 màn hình khác nhau để đặt vé, hãy gộp các
+bước hợp lý trên cùng một màn hình.
+- Sử dụng bottom navigation bar hoặc tab bar để điều hướng giữa các phần
+chính của ứng dụng.
+
+Chương 4: Dark mode và khả năng tùy chỉnh
+
+Nhiều người thích đọc nội dung trong chế độ tối để giảm mỏi mắt. Ứng dụng
+đọc sách thường cho phép:
+- Bật / tắt chế độ tối.
+- Thay đổi kích thước chữ.
+- Chọn font chữ dễ đọc.
+
+Trong app "Sách điện tử" mà bạn đang sử dụng, thanh điều khiển ở cạnh dưới
+cho phép bạn thực hiện chính những thao tác này. Đây là ví dụ nhỏ về khả
+năng tùy chỉnh UI phục vụ UX.
+
+Chương 5: Thiết kế dựa trên phản hồi người dùng
+
+Không có thiết kế nào hoàn hảo ngay từ lần đầu. Bạn nên:
+- Quan sát cách người thật sử dụng sản phẩm.
+- Ghi lại những điểm họ lúng túng, nhầm lẫn hoặc bỏ cuộc.
+- Cải tiến giao diện dựa trên các phản hồi đó.
+
+Thiết kế UI/UX là một quá trình lặp lại: thử nghiệm, đo lường và cải thiện
+dần dần.

@@ -1,0 +1,53 @@
+Chương 1: Vì sao lập trình viên cần kỹ năng mềm?
+
+Nhiều người nghĩ rằng lập trình viên chỉ cần giỏi code là đủ. Thực tế, phần
+lớn thời gian làm việc của bạn là để trao đổi yêu cầu với khách hàng, bàn
+bạc giải pháp với đồng đội và trình bày kết quả cho người khác.
+
+Nếu không có kỹ năng giao tiếp và hợp tác, một lập trình viên giỏi kỹ thuật
+vẫn khó tạo ra ảnh hưởng lớn trong dự án.
+
+Chương 2: Giao tiếp trong nhóm
+
+Giao tiếp tốt không có nghĩa là nói nhiều, mà là nói đúng ý, đúng lúc và
+dễ hiểu. Một số nguyên tắc cơ bản:
+
+- Khi báo lỗi hoặc vấn đề, hãy mô tả ngắn gọn bối cảnh, cách tái hiện và
+  ảnh hưởng của nó.
+- Khi không hiểu yêu cầu, hãy hỏi lại ngay thay vì đoán rồi làm sai.
+- Hạn chế dùng từ ngữ quá kỹ thuật với người không cùng chuyên môn, hãy
+  giải thích bằng ví dụ gần gũi.
+
+Chương 3: Quản lý thời gian
+
+Trong lập trình, ước lượng thời gian là kỹ năng khó nhưng rất quan trọng.
+Bạn có thể luyện bằng cách:
+
+1. Chia nhỏ công việc: thay vì "làm xong module thanh toán", hãy tách thành
+   "thiết kế API", "viết service gọi VNPay", "xử lý callback", "viết unit test".
+2. Ước lượng từng phần nhỏ, sau đó cộng lại.
+3. Ghi chép thực tế mình đã tốn bao lâu, so sánh với ước lượng để rút kinh
+   nghiệm cho lần sau.
+
+Chương 4: Học hỏi và thích nghi
+
+Công nghệ luôn thay đổi. Hôm nay bạn dùng Flutter, ngày mai có thể thêm
+React Native, SwiftUI hoặc một framework mới. Kỹ năng quan trọng nhất là
+khả năng tự học:
+
+- Biết cách đọc tài liệu chính thức.
+- Biết tìm kiếm trên Internet một cách hiệu quả.
+- Biết thử nghiệm trên các project nhỏ trước khi áp dụng vào dự án lớn.
+
+Chương 5: Kết nối và phát triển sự nghiệp
+
+Lập trình viên không chỉ ngồi trước màn hình. Hãy tham gia cộng đồng,
+chia sẻ kinh nghiệm và học hỏi từ những người đi trước. Bạn có thể:
+
+- Tham gia các group lập trình trên mạng xã hội.
+- Góp code cho dự án mã nguồn mở.
+- Viết blog hoặc chia sẻ trên các diễn đàn kỹ thuật.
+
+Mỗi mối quan hệ bạn xây dựng hôm nay có thể trở thành cơ hội nghề nghiệp
+trong tương lai. Kết hợp giữa kỹ năng kỹ thuật và kỹ năng mềm, bạn sẽ có
+một hành trình làm nghề vững chắc và thú vị hơn rất nhiều.

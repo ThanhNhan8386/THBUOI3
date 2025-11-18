@@ -1,0 +1,124 @@
+{
+  "project_info": {
+    "project_number": "343027934013",
+    "project_id": "minimal-ace65",
+    "storage_bucket": "minimal-ace65.firebasestorage.app"
+  },
+  "client": [
+    {
+      "client_info": {
+        "mobilesdk_app_id": "1:343027934013:android:00b87dffd00cda0e5e1b54",
+        "android_client_info": {
+          "package_name": "com.company.minimal"
+        }
+      },
+      "oauth_client": [],
+      "api_key": [
+        {
+          "current_key": "AIzaSyAkhDwa5Nmret00nCTRLIT4Layi6bYMnYo"
+        }
+      ],
+      "services": {
+        "appinvite_service": {
+          "other_platform_oauth_client": []
+        }
+      }
+    },
+    {
+      "client_info": {
+        "mobilesdk_app_id": "1:343027934013:android:d80f86bc50777b4a5e1b54",
+        "android_client_info": {
+          "package_name": "com.company.minimal1"
+        }
+      },
+      "oauth_client": [],
+      "api_key": [
+        {
+          "current_key": "AIzaSyAkhDwa5Nmret00nCTRLIT4Layi6bYMnYo"
+        }
+      ],
+      "services": {
+        "appinvite_service": {
+          "other_platform_oauth_client": []
+        }
+      }
+    },
+    {
+      "client_info": {
+        "mobilesdk_app_id": "1:343027934013:android:47133dcbe9ebad545e1b54",
+        "android_client_info": {
+          "package_name": "com.example.personal_expense_manager"
+        }
+      },
+      "oauth_client": [],
+      "api_key": [
+        {
+          "current_key": "AIzaSyAkhDwa5Nmret00nCTRLIT4Layi6bYMnYo"
+        }
+      ],
+      "services": {
+        "appinvite_service": {
+          "other_platform_oauth_client": []
+        }
+      }
+    },
+    {
+      "client_info": {
+        "mobilesdk_app_id": "1:343027934013:android:7e6e97cea6c921cb5e1b54",
+        "android_client_info": {
+          "package_name": "com.example.restaurant_review_app"
+        }
+      },
+      "oauth_client": [],
+      "api_key": [
+        {
+          "current_key": "AIzaSyAkhDwa5Nmret00nCTRLIT4Layi6bYMnYo"
+        }
+      ],
+      "services": {
+        "appinvite_service": {
+          "other_platform_oauth_client": []
+        }
+      }
+    },
+    {
+      "client_info": {
+        "mobilesdk_app_id": "1:343027934013:android:bc3cb931b4b655445e1b54",
+        "android_client_info": {
+          "package_name": "com.example.th1"
+        }
+      },
+      "oauth_client": [],
+      "api_key": [
+        {
+          "current_key": "AIzaSyAkhDwa5Nmret00nCTRLIT4Layi6bYMnYo"
+        }
+      ],
+      "services": {
+        "appinvite_service": {
+          "other_platform_oauth_client": []
+        }
+      }
+    },
+    {
+      "client_info": {
+        "mobilesdk_app_id": "1:343027934013:android:e53eaf9cd38016ed5e1b54",
+        "android_client_info": {
+          "package_name": "com.example.th3_lab3"
+        }
+      },
+      "oauth_client": [],
+      "api_key": [
+        {
+          "current_key": "AIzaSyAkhDwa5Nmret00nCTRLIT4Layi6bYMnYo"
+        }
+      ],
+      "services": {
+        "appinvite_service": {
+          "other_platform_oauth_client": []
+        }
+      }
+    }
+  ],
+  "configuration_version": "1"
+}

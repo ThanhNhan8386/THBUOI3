@@ -1,0 +1,56 @@
+Chương 1: Dữ liệu là gì?
+
+Trong thời đại số, mọi hành động của người dùng đều có thể trở thành dữ
+liệu: lượt nhấn nút, thời gian xem một trang, số km đã chạy, hay thậm chí là
+nhiệt độ đo được mỗi phút trong ngày. Dữ liệu là nguyên liệu thô, còn giá trị
+thực sự nằm ở khả năng phân tích và rút ra thông tin hữu ích từ chúng.
+
+Dữ liệu có thể được chia thành nhiều loại:
+- Dữ liệu dạng bảng (table): giống như file Excel với hàng và cột.
+- Dữ liệu dạng văn bản (text): tin nhắn, bình luận, email...
+- Dữ liệu dạng thời gian (time series): giá cổ phiếu, nhiệt độ, lượng truy cập.
+- Dữ liệu phi cấu trúc: hình ảnh, video, âm thanh.
+
+Chương 2: Công cụ phân tích dữ liệu
+
+Khi nói đến phân tích dữ liệu, người ta thường nhắc đến Python với các thư
+viện mạnh mẽ như NumPy, pandas và Matplotlib. Trong đó:
+- NumPy hỗ trợ các phép tính nhanh trên mảng và ma trận.
+- pandas cung cấp kiểu dữ liệu DataFrame giúp làm việc với dữ liệu dạng bảng.
+- Matplotlib và Seaborn dùng để vẽ biểu đồ trực quan.
+
+Một quy trình phân tích dữ liệu đơn giản thường bao gồm:
+1. Thu thập dữ liệu.
+2. Làm sạch dữ liệu (xử lý giá trị thiếu, loại bỏ trùng lặp).
+3. Phân tích mô tả (thống kê cơ bản: trung bình, min, max, phân phối).
+4. Trực quan hóa (vẽ biểu đồ).
+5. Đưa ra kết luận hoặc mô hình dự đoán.
+
+Chương 3: Làm sạch dữ liệu
+
+Trong thực tế, dữ liệu hiếm khi "sạch" như trong sách giáo trình. Bạn sẽ gặp
+những vấn đề như:
+- Cột bị thiếu giá trị.
+- Dữ liệu nhập sai định dạng (ví dụ: số nhưng lại chứa ký tự).
+- Bản ghi trùng lặp do người dùng gửi form nhiều lần.
+
+Làm sạch dữ liệu là bước tốn thời gian nhưng vô cùng quan trọng. Nếu bỏ qua
+bước này, mọi kết quả phân tích phía sau đều có nguy cơ sai lệch.
+
+Chương 4: Phân tích và trực quan hóa
+
+Sau khi dữ liệu đã được làm sạch, bạn có thể bắt đầu tính toán và vẽ biểu
+đồ. Ví dụ:
+- Vẽ histogram để xem phân phối điểm số của một lớp học.
+- Vẽ line chart để theo dõi doanh thu từng tháng.
+- Vẽ bar chart so sánh số sản phẩm bán ra giữa các danh mục.
+
+Việc trực quan hóa giúp bạn và người xem dễ dàng nắm bắt xu hướng thay vì
+chỉ nhìn vào một bảng số khô khan.
+
+Chương 5: Kết luận
+
+Phân tích dữ liệu không chỉ là viết vài dòng code và vẽ vài biểu đồ. Đó là
+quá trình đặt câu hỏi, kiểm tra giả thuyết và kể lại câu chuyện ẩn sau những
+con số. Khi kết hợp tốt giữa kiến thức thống kê, kỹ năng lập trình và khả
+năng trực quan hóa, bạn có thể biến dữ liệu thành quyết định có giá trị.

@@ -1,0 +1,57 @@
+Chương 1: Giới thiệu Flutter
+
+Flutter là một bộ SDK do Google phát triển, cho phép bạn xây dựng ứng dụng
+di động, web và desktop chỉ với một codebase duy nhất. Điểm đặc biệt của
+Flutter là mọi thứ đều là widget: từ một dòng chữ nhỏ, một nút bấm cho đến
+cả một màn hình phức tạp.
+
+Khi lập trình với Flutter, bạn sẽ thường xuyên làm việc với:
+- Widget hiển thị (Text, Image, Icon...)
+- Widget bố cục (Row, Column, Stack, ListView...)
+- Widget tương tác (GestureDetector, InkWell, ElevatedButton...)
+
+Mỗi widget sẽ trả về một cây widget con, và Flutter sẽ vẽ lại giao diện khi
+trạng thái thay đổi. Khái niệm "state" chính là điểm mấu chốt quyết định
+giao diện hiển thị như thế nào tại một thời điểm.
+
+Chương 2: Cấu trúc một dự án Flutter
+
+Một dự án Flutter cơ bản thường có các thư mục sau:
+
+- lib/: chứa code Dart chính của bạn. Quan trọng nhất là file main.dart.
+- android/ và ios/: chứa cấu hình native cho từng nền tảng.
+- assets/: chứa hình ảnh, file văn bản hoặc tài nguyên tĩnh khác.
+
+Trong file main.dart, bạn sẽ thấy hàm main() và một widget gốc (thường là
+MaterialApp hoặc CupertinoApp). Từ widget gốc này, bạn sẽ điều hướng tới các
+màn hình khác nhau trong ứng dụng.
+
+Chương 3: StatefulWidget và StatelessWidget
+
+StatelessWidget là widget không có trạng thái bên trong. Nó chỉ nhận dữ liệu
+thông qua constructor và vẽ giao diện dựa trên dữ liệu đó. Nếu dữ liệu thay
+đổi, bạn phải tạo lại widget.
+
+StatefulWidget thì ngược lại: nó có một đối tượng State đi kèm, cho phép bạn
+lưu trữ và cập nhật trạng thái trong quá trình app chạy. Mỗi khi trạng thái
+thay đổi, bạn gọi setState() để yêu cầu Flutter vẽ lại giao diện.
+
+Ví dụ phổ biến nhất là một bộ đếm số: mỗi lần người dùng nhấn nút, biến
+counter tăng lên và Text hiển thị giá trị mới.
+
+Chương 4: Quản lý trạng thái
+
+Khi ứng dụng trở nên phức tạp, việc truyền dữ liệu giữa các widget bằng
+constructor sẽ trở nên rối rắm. Lúc này, bạn cần đến các giải pháp quản lý
+trạng thái như Provider, Riverpod hoặc BLoC.
+
+Ý tưởng chung là tách phần "logic" và "trạng thái" ra khỏi widget giao diện.
+Widget chỉ việc lắng nghe thay đổi và vẽ lại, còn phần xử lý thêm, sửa, xóa
+dữ liệu được đặt trong các lớp riêng biệt.
+
+Chương 5: Kết luận
+
+Flutter là một công cụ mạnh mẽ, nhưng để sử dụng hiệu quả bạn cần nắm chắc
+các khái niệm cơ bản như widget, state, tree và cách quản lý trạng thái.
+Khi hiểu được nền tảng này, bạn sẽ dễ dàng xây dựng những ứng dụng đẹp và
+mượt mà, giống như app "Sách điện tử" mà bạn đang xem.
